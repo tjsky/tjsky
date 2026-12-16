@@ -5,7 +5,7 @@ on:
   # Run workflow automatically
   schedule:
     # Runs every hour, on the hour
-    - cron: '20 * * * *'
+    - cron: '20 */4 * * *'
 permissions:
   contents: write
 
